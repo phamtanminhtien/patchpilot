@@ -6,7 +6,7 @@ RUN corepack enable && pnpm install --frozen-lockfile
 COPY web/ ./
 RUN pnpm build
 
-FROM golang:1.26-alpine AS api-build
+FROM golang:1.27-alpine AS api-build
 
 RUN apk add --no-cache git
 WORKDIR /src
